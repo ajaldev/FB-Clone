@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Facebook Clone</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+
+<body>
+
+    <!-- Main Header -->
+    <header class="app-header">
+
+        <!-- Logo and Search -->
+        <div class="header-left">
+
+            <div class="facebook-logo">
+                f
+            </div>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    placeholder="Search Facebook"
+                    aria-label="Search Facebook"
+                >
+            </div>
+
+        </div>
+
+        <!-- Navigation Menu -->
+        <nav class="header-center">
+
+            <button type="button" class="nav-item active" aria-label="Home">
+                🏠
+            </button>
+
+            <button type="button" class="nav-item" aria-label="Video">
+                ▶
+            </button>
+
+            <button type="button" class="nav-item" aria-label="Groups">
+                👥
+            </button>
+
+            <button type="button" class="nav-item" aria-label="Gaming">
+                🎮
+            </button>
+
+        </nav>
+
+       
+        <div class="header-right">
+
+            <button type="button" class="header-action" aria-label="Menu">
+                ☰
+            </button>
+
+            <button type="button" class="header-action" aria-label="Messages">
+                💬
+            </button>
+
+            <button type="button" class="header-action" aria-label="Notifications">
+                🔔
+            </button>
+
+            <button type="button" class="profile-button" aria-label="Profile">
+                J
+            </button>
+
+            <button type="button" id="theme-toggle" class="header-action">
+                🌙
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- created left side bar -> shows profile and shortcuts -->
+    <!-- created center section -> post and new feed -->
+    <!-- right side bar -> contacts and suggestions  -->
+
+
+
+
+<div class="page-layout">
+
+     <!-- Left Sidebar  -->
+    <aside class="left-sidebar">
+
+        <h3>Menu</h3>
+
+        <div class="sidebar-item">
+            👤 My Profile
+        </div>
+
+        <div class="sidebar-item">
+            👥 Friends
+        </div>
+
+        <div class="sidebar-item">
+            👨‍👩‍👧 Groups
+        </div>
+
+        <div class="sidebar-item">
+            🛒 Marketplace
+        </div>
+
+        <div class="sidebar-item">
+            📺 Watch
+        </div>
+
+        <div class="sidebar-item">
+            🕒 Memories
+        </div>
+
+    </aside>
+
+
+    <!-- Center Feed -->
+    <main class="feed-column">
+
+        <section class="create-post">
+
+            <h3>Create Post</h3>
+
+            <p>What's on your mind?</p>
+
+        </section>
+
+
+        
+    <section class="news-feed">
+
+    <h2>News Feed</h2>
+
+    <!-- Posts will be inserted here using JavaScript -->
+    <div id="posts-container">
+
+    </div>
+
+</section>
+
+
+    </main>
+
+
+    <!-- Right Sidebar -->
+    <aside class="right-sidebar">
+
+        <h3>Contacts</h3>
+
+        <div class="contact-item">
+            🟢 Ajal
+        </div>
+
+        <div class="contact-item">
+            🟢 Dev
+        </div>
+
+        <div class="contact-item">
+            🟢 Jishnu
+        </div>
+
+        <div class="contact-item">
+            🟢 vijayan
+        </div>
+
+    </aside>
+
+</div>
+
+
+</body>
+
+
+</html>
